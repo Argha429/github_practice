@@ -1,0 +1,225 @@
+﻿Diagnose log at 2026-12-27T05:40:05Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26300)
+Reading environment variables... OK
+ Variables:
+EFC_12708_3789132940=1
+PUBLIC=C:\Users\Public
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\bettex\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-1d38e4887b4ac4f5.txt
+ALLUSERSPROFILE=C:\ProgramData
+LOGONSERVER=\\3D-DESKTOP-BETT
+LOCALAPPDATA=C:\Users\bettex\AppData\Local
+_CONDA_EXE=C:\Users\Bettex\miniconda3\Scripts\conda.exe
+ProgramData=C:\ProgramData
+GGML_CUDA_DISABLE_VMM=1
+SSL_CERT_FILE=C:\Users\Bettex\miniconda3\Library\ssl\cacert.pem
+GGML_CUDA_DISABLE_GRAPHS=1
+TMPDIR=C:\Users\bettex\AppData\Local\Temp
+EFC_12708_1592913036=1
+PROCESSOR_REVISION=b701
+BUNDLED_DEBUGPY_PATH=c:\Users\bettex\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy
+ProgramW6432=C:\Program Files
+RlsSvcPort=22112
+CONDA_DEFAULT_ENV=base
+PYTHONSTARTUP=c:\Users\bettex\AppData\Roaming\Code\User\workspaceStorage\4773515d6631b55549e96beed31fb80a\ms-python.python\pythonrc.py
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\bettex\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass-main.js
+CONDA_SHLVL=1
+SystemDrive=C:
+ZES_ENABLE_SYSMAN=1
+GGML_CUDA_PDL=0
+OS=Windows_NT
+PROCESSOR_ARCHITECTURE=x86
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+EFC_12708_4126798990=1
+PYDEVD_DISABLE_FILE_VALIDATION=1
+CommonProgramW6432=C:\Program Files\Common Files
+OLLAMA_VULKAN=false
+ProgramFiles(x86)=C:\Program Files (x86)
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+USERNAME=bettex
+OLLAMA_KV_CACHE_TYPE=f16
+LLAMA_ARG_FIT=off
+GIT_ASKPASS=c:\Users\bettex\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\70789581cae28aa7\askpass.sh
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_INJECTION=1
+TERM=xterm-256color
+CUDA_PATH=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8
+LANG=en_US.UTF-8
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+ProgramFiles=C:\Program Files (x86)
+OneDrive=C:\Users\bettex\OneDrive - Weihai Bettex International Trading
+PSModulePath=C:\Users\bettex\OneDrive - Weihai Bettex International Trading\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+ACSetupSvcPort=23210
+APPDATA=C:\Users\bettex\AppData\Roaming
+FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+COMPUTERNAME=3D-DESKTOP-BETT
+CONDA_PROMPT_MODIFIER=(base) 
+CONDA_EXE=C:\Users\Bettex\miniconda3\Scripts\conda.exe
+EFC_12708_1262719628=1
+FPS_BROWSER_USER_PROFILE_STRING=Default
+DriverData=C:\Windows\System32\Drivers\DriverData
+SystemRoot=C:\WINDOWS
+ComSpec=C:\WINDOWS\system32\cmd.exe
+CONDA_PYTHON_EXE=C:\Users\Bettex\miniconda3\python.exe
+PROCESSOR_LEVEL=6
+HOMEDRIVE=C:
+EFC_12708_2946480783=1
+CUDA_HOME=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8
+USERPROFILE=C:\Users\bettex
+MSYSTEM=MINGW64
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+COPILOT_DEBUG_NONCE=e71a1cbe41a0f7f07eeb3cf3c096ead1
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\bettex\bin;C:\Users\Bettex\miniconda3;C:\Users\Bettex\miniconda3\Library\mingw-w64\bin;C:\Users\Bettex\miniconda3\Library\usr\bin;C:\Users\Bettex\miniconda3\Library\bin;C:\Users\Bettex\miniconda3\Scripts;C:\Users\Bettex\miniconda3\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\libnvvp;.;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files (x86)\cloudflared;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Program Files\NVIDIA Corporation\Nsight Compute 2025.1.0;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Users\bettex\.local\bin;C:\Users\bettex\miniconda3\envs\wanvideo;C:\Users\bettex\miniconda3\envs\wanvideo\Library\mingw-w64\bin;C:\Users\bettex\miniconda3\envs\wanvideo\Library\usr\bin;C:\Users\bettex\miniconda3\envs\wanvideo\Library\bin;C:\Users\bettex\miniconda3\envs\wanvideo\Scripts;C:\Users\bettex\miniconda3\envs\wanvideo\bin;c:\Users\bettex\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\bettex\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\bettex\miniconda3\condabin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files (x86)\cloudflared;C:\Program Files\Git\cmd;C:\Program Files\nodejs;C:\Users\bettex\miniconda3;C:\Users\bettex\miniconda3\Library\mingw-w64\bin;C:\Users\bettex\miniconda3\Library\usr;C:\Users\bettex\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Tesseract-OCR;C:\Users\bettex\AppData\Local\Programs\Ollama;C:\Users\bettex\AppData\Roaming\npm;C:\Users\bettex\AppData\Local\Programs\Antigravity\bin;C:\Users\bettex\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\bettex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\bettex\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\scripts\noConfigScripts;c:\Users\bettex\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\bettex\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+windir=C:\WINDOWS
+SESSIONNAME=Console
+OLLAMA_IGPU_ENABLE=0
+CONDA_PREFIX=C:\Users\Bettex\miniconda3
+TERM_PROGRAM_VERSION=1.151.1
+TESSDATA_PREFIX=C:\Program Files\Tesseract-OCR\tessdata
+TERM_PROGRAM=vscode
+USERDOMAIN=3D-DESKTOP-BETT
+NUMBER_OF_PROCESSORS=32
+__CONDA_OPENSSL_CERT_FILE_SET=1
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_24176_FHQYBRUYQXIJRCEF
+_CONDA_ROOT=C:\Users\Bettex\miniconda3
+CUDA_PATH_V12_8=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8
+VSCODE_GIT_ASKPASS_NODE=C:\Users\bettex\AppData\Local\Programs\Microsoft VS Code\Code.exe
+TMP=C:\Users\bettex\AppData\Local\Temp
+USERDOMAIN_ROAMINGPROFILE=3D-DESKTOP-BETT
+PLINK_PROTOCOL=ssh
+GIT_TRACE2_PARENT_SID=c6532a6d-0588-4f35-8b08-d923a525e1c9
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-49822ed1ee-sock
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+EFC_12708_2283032206=1
+HOMEPATH=\Users\bettex
+COLORTERM=truecolor
+HOME=C:\Users\bettex
+PROCESSOR_ARCHITEW6432=AMD64
+TEMP=C:\Users\bettex\AppData\Local\Temp
+OLLAMA_LLM_LIBRARY=cuda_v12
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\bettex\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\bettex\AppData\Local\Temp\693546f0b8a6852b882edd37'... OK
+Reading from temporary file 'C:\Users\bettex\AppData\Local\Temp\693546f0b8a6852b882edd37'... OK
+Deleting temporary file 'C:\Users\bettex\AppData\Local\Temp\693546f0b8a6852b882edd37'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\bettex
+UserDataDirectoryPath: C:\Users\bettex\.gcm
+GetCurrentDirectory(): D:\Argha\github_practice
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:57989/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.52.0.windows.1'
+Locating current repository...Git repository at 'D:/Argha/github_practice/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/bettex/.gitconfig	user.email=arghasghsc@gmail.com
+file:C:/Users/bettex/.gitconfig	user.name=Argha429
+file:C:/Users/bettex/.gitconfig	credential.helper=manager
+file:C:/Users/bettex/.gitconfig	credential.https://github.com.provider=github
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/Argha429/github_practice.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+file:.git/config	branch.main.remote=origin
+file:.git/config	branch.main.merge=refs/heads/main
+file:.git/config	branch.main.vscode-merge-base=origin/main
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\bettex\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\bettex\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
